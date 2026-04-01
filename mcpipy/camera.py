@@ -1,6 +1,5 @@
 from mc import *
 import pygame.camera
-from time import sleep
 from sys import argv
 
 COLORS = ( (35,0, 222,222,222),

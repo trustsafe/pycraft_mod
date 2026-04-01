@@ -10,13 +10,8 @@
 #   https://scratch.mit.edu/discuss/topic/18117/
 #
 
-import json
-import requests
 from flask import Flask
 import logging
-import os
-import sys
-from os import path
 import pycraft_minetest as pcmt
 import time
 

@@ -3,7 +3,6 @@
 #
 
 import mcpi.minecraft as minecraft
-import mcpi.block as block
 from mcpi.block import *
 from mcpi.entity import *
 from math import *

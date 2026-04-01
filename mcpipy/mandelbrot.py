@@ -4,7 +4,6 @@
 
 from mc import *
 import mcpi.settings
-import cmath
 import time
 import sys
 

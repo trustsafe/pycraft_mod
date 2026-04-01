@@ -8,7 +8,6 @@
 
 from mc import *
 import mcpi.settings as settings
-import cmath
 import time
 import sys
 from random import uniform

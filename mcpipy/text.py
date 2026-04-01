@@ -3,7 +3,6 @@
 #
 
 import sys
-import time
 import mcpi.minecraft as minecraft
 
 ALIGN_LEFT = 0

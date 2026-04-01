@@ -1,6 +1,5 @@
 import pycraft_minetest as pcmt
 import pycraft_minetest.blocklist as blocklist
-import PIL as pl
 
 """ 
    converte immagini jpg/png/gif in minetest usando blocchi di lana colorata come pixel 

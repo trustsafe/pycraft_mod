@@ -2,7 +2,6 @@
 # http://www.minecraftforum.net/topic/1698103-camerasetpos-not-working-magic-trick/
 
 import mcpi.minecraft as minecraft
-import mcpi.block as block
 import time as time
 
 mc = minecraft.Minecraft.create()

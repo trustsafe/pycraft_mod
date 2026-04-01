@@ -196,7 +196,6 @@ class Vehicle():
             self.baseVehicle[(pos[0]-x0,pos[1]-y0,pos[2]-z0)] = self.curVehicle[pos]
 
         if flash:
-            import time
             for pos in sorted(self.curVehicle, key=lambda a : Vehicle.keyFunction(self.curVehicle,Vehicle.EMPTY,a)):
                 self.safeSetBlockWithData(pos,self.curVehicle[pos])
 

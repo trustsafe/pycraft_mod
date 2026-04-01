@@ -4,7 +4,6 @@
 # L-system with turtle graphics
 #
 
-import collections
 import random
 import mcpi.settings
 from mcturtle import *

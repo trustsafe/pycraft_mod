@@ -24,9 +24,7 @@ Copyright (c) 2010-2013 Thomas Woolford and contributors
 
 from struct import Struct, error as StructError
 from gzip import GzipFile
-import zlib
 from collections import MutableMapping, MutableSequence, Sequence
-import os, io
 
 try:
     str

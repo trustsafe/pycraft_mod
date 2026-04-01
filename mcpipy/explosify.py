@@ -3,7 +3,6 @@
 #
 
 from mc import *
-import math
 import sys
 from ast import literal_eval
 

@@ -5,7 +5,6 @@
 
 from mc import *
 import time
-import os
 
 mc = Minecraft()
 
